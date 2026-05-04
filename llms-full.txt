@@ -1,0 +1,51 @@
+# Geotecnia1 — Rio Branco
+
+> Geotechnical engineering services in Rio Branco, Brasil.
+
+## Services
+- [Ancoragens](https://rio-branco.geotecnia1.sbs/ancoragens/)
+- [Cbr Viario](https://rio-branco.geotecnia1.sbs/cbr-viario/)
+- [Colunas Brita](https://rio-branco.geotecnia1.sbs/colunas-brita/)
+- [Densidade Cone Areia](https://rio-branco.geotecnia1.sbs/densidade-cone-areia/)
+- [Ensaio Cpt](https://rio-branco.geotecnia1.sbs/ensaio-cpt/)
+- [Ensaios Proctor](https://rio-branco.geotecnia1.sbs/ensaios-proctor/)
+- [Escavacoes](https://rio-branco.geotecnia1.sbs/escavacoes/)
+- [Escavacoes Profundas](https://rio-branco.geotecnia1.sbs/escavacoes-profundas/)
+- [Estabilidade Taludes](https://rio-branco.geotecnia1.sbs/estabilidade-taludes/)
+- [Estacas](https://rio-branco.geotecnia1.sbs/estacas/)
+- [Fundacoes](https://rio-branco.geotecnia1.sbs/fundacoes/)
+- [Geotecnia Viaria](https://rio-branco.geotecnia1.sbs/geotecnia-viaria/)
+- [Granulometria](https://rio-branco.geotecnia1.sbs/granulometria/)
+- [Injecoes](https://rio-branco.geotecnia1.sbs/injecoes/)
+- [Investigacao](https://rio-branco.geotecnia1.sbs/investigacao/)
+- [Isolamento Sismico](https://rio-branco.geotecnia1.sbs/isolamento-sismico/)
+- [Lab In Situ](https://rio-branco.geotecnia1.sbs/lab-in-situ/)
+- [Laboratorio](https://rio-branco.geotecnia1.sbs/laboratorio/)
+- [Limites Atterberg](https://rio-branco.geotecnia1.sbs/limites-atterberg/)
+- [Liquefacao](https://rio-branco.geotecnia1.sbs/liquefacao/)
+- [Masw](https://rio-branco.geotecnia1.sbs/masw/)
+- [Melhoramento](https://rio-branco.geotecnia1.sbs/melhoramento/)
+- [Microzoneamento Sismico](https://rio-branco.geotecnia1.sbs/microzoneamento-sismico/)
+- [Monitoramento Escavacoes](https://rio-branco.geotecnia1.sbs/monitoramento-escavacoes/)
+- [Muros Contencao](https://rio-branco.geotecnia1.sbs/muros-contencao/)
+- [Pavimento Flexivel](https://rio-branco.geotecnia1.sbs/pavimento-flexivel/)
+- [Pavimento Rigido](https://rio-branco.geotecnia1.sbs/pavimento-rigido/)
+- [Permeabilidade In Situ](https://rio-branco.geotecnia1.sbs/permeabilidade-in-situ/)
+- [Pocos Inspecao](https://rio-branco.geotecnia1.sbs/pocos-inspecao/)
+- [Radiers](https://rio-branco.geotecnia1.sbs/radiers/)
+- [Refracao Sismica](https://rio-branco.geotecnia1.sbs/refracao-sismica/)
+- [Resistividade](https://rio-branco.geotecnia1.sbs/resistividade/)
+- [Sapatas](https://rio-branco.geotecnia1.sbs/sapatas/)
+- [Sismica](https://rio-branco.geotecnia1.sbs/sismica/)
+- [Sondagens Spt](https://rio-branco.geotecnia1.sbs/sondagens-spt/)
+- [Taludes](https://rio-branco.geotecnia1.sbs/taludes/)
+- [Triaxial](https://rio-branco.geotecnia1.sbs/triaxial/)
+- [Tuneis Solo Mole](https://rio-branco.geotecnia1.sbs/tuneis-solo-mole/)
+- [Vibrocompactacao](https://rio-branco.geotecnia1.sbs/vibrocompactacao/)
+
+## Contact
+- Website: https://rio-branco.geotecnia1.sbs/
+
+## About
+This site provides geotechnical engineering services in Rio Branco, Brasil.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
